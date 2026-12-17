@@ -1,0 +1,61 @@
+.app {
+  --celda: 40px;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  background: #f8fafc;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #16a34a;
+}
+
+.titulo.oculto {
+  visibility: hidden;
+}
+
+.arbol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.fila {
+  display: flex;
+  gap: 6px;
+}
+
+.cuadrado {
+  width: var(--celda);
+  height: var(--celda);
+  box-sizing: border-box;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.cuadrado.copa   { background: #86efac; }
+.cuadrado.tronco { background: #a16207; }
+.cuadrado.maceta { background: #4b5563; }
+.cuadrado.luz    { background: #fde047; border: 3px solid #ca8a04; }
+
+.boton-magia {
+  padding: 10px 28px;
+  font: inherit;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border: 3px solid #ca8a04;
+  border-radius: 8px;
+  background: #fef9c3;
+  color: #713f12;
+}
+.boton-magia:hover {
+  background: #fde047;
+}
