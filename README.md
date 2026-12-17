@@ -1,16 +1,23 @@
-# React + Vite
+# Árbol de Navidad
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación hecha con React y Vite que dibuja un árbol de Navidad con cuadrados de colores. Un botón MAGIA enciende y apaga unas luces en la copa.
 
-Currently, two official plugins are available:
+## Qué contiene
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Copa verde de 7 filas que se estrecha hacia arriba: 1, 3, 3, 5, 5, 7 y 7 cuadrados.
+* Tronco marrón de 5 de alto por 3 de ancho.
+* Maceta gris oscuro de 2 de alto por 5 de ancho.
+* Botón MAGIA debajo del árbol. Al pulsarlo, 12 cuadrados de la copa pasan a amarillo con borde amarillo oscuro y aparece el título "¡FELIZ NAVIDAD 2026!" sobre el árbol. Al volver a pulsar se apagan y el título se oculta.
 
-## React Compiler
+El código está en `src`. `App.jsx` guarda con `useState` si la magia está activada y cambia el título de la pestaña con `useEffect`. Los cuatro componentes están en `src/Components`: `Copa.jsx`, `Tronco.jsx`, `Maceta.jsx` y `Boton.jsx`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Cómo iniciarla
 
-## Expanding the ESLint configuration
+Necesitas Node.js instalado. Desde la carpeta del proyecto:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+npm install
+npm run dev
+```
+
+Abre en el navegador la dirección que muestre Vite, normalmente http://localhost:5173.

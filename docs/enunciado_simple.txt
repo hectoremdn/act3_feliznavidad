@@ -1,0 +1,33 @@
+Crea un proyecto con React y Vite que dibuje un árbol de Navidad hecho con cuadrados de colores y un botón MAGIA que enciende y apaga unas luces.
+
+El árbol:
+
+Cada cuadrado es un div de unos 50px, con el relleno de su color y un borde de un tono más oscuro.
+La copa mide 7 de alto por 7 de ancho y es de color verde.
+El tronco mide 5 de alto por 3 de ancho y es de color marrón.
+La maceta mide 2 de alto por 5 de ancho y es de color gris oscuro.
+Las tres partes van centradas una sobre otra: copa arriba, tronco en medio y maceta abajo.
+La copa es un triángulo escalonado. La fila de abajo mide 7 cuadrados y, cada 2 filas hacia arriba, se quita un cuadrado por cada lado. De arriba abajo, las filas miden 1, 3, 3, 5, 5, 7 y 7 cuadrados.
+
+El botón:
+
+Debajo del árbol va un botón con el texto MAGIA.
+Al pulsarlo se iluminan algunos cuadrados de la copa: el propio cuadrado pasa a amarillo, con borde amarillo oscuro. No se dibuja un cuadrado nuevo dentro del verde.
+Al volver a pulsar, los cuadrados recuperan su color verde.
+Elige tú qué cuadrados se iluminan, pero repártelos por varias filas de la copa.
+
+Componentes:
+
+Debe haber exactamente 4 componentes, cada uno en su archivo dentro de src/Components: Copa.jsx, Tronco.jsx, Maceta.jsx y Boton.jsx.
+App.jsx coloca los cuatro y guarda el estado.
+No crees un componente aparte para el cuadrado: cada cuadrado es un div escrito dentro del componente que lo usa.
+
+Hooks:
+
+Usa solo useState y useEffect.
+Con useState, en App, guarda si la magia está activada. Pasa ese valor a Copa por props, y pasa a Boton la función que lo cambia.
+Con useEffect cambia el título de la pestaña (document.title). Con las luces encendidas debe decir "Feliz Navidad" y con las luces apagadas, el título normal.
+
+Consejo:
+
+No escribas los 56 div a mano. Genera las filas y los cuadrados con map.
